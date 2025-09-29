@@ -3,13 +3,13 @@
 function reverseString(text) {
     return (text.split('').reverse().join(''));
 }
-const reversed = reverseString('hello');
-console.log(reversed);
+const reversed = reverseString('forhad');
+//console.log(reversed);
 
 
 // Problem 2: Count Vowels in a String
 function countVowel(text) {
-    let input = ('programming').split('');
+    let input = text.split('');
     let vowels = ('aeiou').split('');
     let totalVowel = 0;
 
@@ -22,19 +22,20 @@ function countVowel(text) {
     }
     return totalVowel;
 }
-const vowels = countVowel('programming');
+const vowels = countVowel('forhadul');
 //console.log(vowels);
 
 
 // Problem 3: Check for Palindrome
 function checkPalindrome(txt) {
-    str = txt.toLowerCase();
+    const str = txt.toLowerCase();
     const reversed = str.split('').reverse().join('');
     return txt === reversed;
 
 }
-const result = checkPalindrome('medam');
-console.log(result);
+const result = checkPalindrome('hello');
+//console.log(result);
+
 
 // Problem 4: Find the Maximum Number
 function findMaximum(numbers) {
@@ -61,7 +62,7 @@ function removeDuplicate(numbers) {
     return unqueNumber;
 }
 const afterRemoveDuplicat = removeDuplicate([1, 2, 2, 3, 4, 4]);
-console.log(afterRemoveDuplicat);
+//console.log(afterRemoveDuplicat);
 
 
 // Problem 6: Sum of All Numbers in an Array
@@ -69,12 +70,12 @@ function sumOfArray(numbers) {
 
     let sum = 0
     for (const s of numbers) {
-        sum += s;
+        sum  += s;
     }
     return sum;
 }
-const totalSum = sumOfArray([1, 2, 3, 4])
-// console.log(totalSum);
+const totalSum = sumOfArray([20, 30, 10])
+//console.log(totalSum);
 
 
 // Problem 7: Find Even Numbers in an Array
@@ -87,9 +88,8 @@ function findEvenNumber(numbers) {
     }
     return evenNumber;
 }
-const evenNumbers = findEvenNumber([1, 2, 3, 4, 5, 6]);
-// console.log(evenNumbers);
-
+const evenNumbers = findEvenNumber([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]);
+console.log(evenNumbers);
 
 
 // Problem 8: Capitalize First Letter of Each Word
@@ -100,6 +100,7 @@ function capitalizeFirstLetter(text) {
 }
 const capitalizedResult = capitalizeFirstLetter('hello world');
 //console.log(capitalizedResult);
+
 
 // Problem 9: Find the Factorial of a Number
 function findFactorial(num) {
